@@ -1,13 +1,53 @@
 <!DOCTYPE html>
-<!-- Forwards wvwhome.github.io to the current page. To point it at another page, change both addresses below. -->
+<!--
+  Home page of wvwhome.github.io: links to the published pages, newest first.
+  To add one, copy an <li> block below and change its address and words.
+  The small Moons show how much was lit at 6 AM on each date.
+
+  Change History
+  12/31/26: Links to the pages, instead of forwarding to one of them.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Venus, Moon, Mars and Jupiter, December 31, 2026</title>
-<meta http-equiv="refresh" content="0; url=/moon_venus_2026_12_31/moon_venus_2026_12_31.html">
+<title>The sky from Vermont, December 2026</title>
+<style>
+  * { box-sizing:border-box; }
+  html { min-height:100%; background:linear-gradient(#0b1230,#27386e) fixed #0b1230; }
+  body { margin:0 auto; max-width:760px; padding:clamp(28px,8vh,88px) clamp(16px,4vw,40px) 48px; color:#fff; color-scheme:dark;
+         font:400 1.0625rem/1.5 Bahnschrift,"DIN Alternate","Avenir Next",Avenir,"Segoe UI",sans-serif; }
+  h1 { font-size:clamp(2rem,6vw,3.25rem); font-stretch:85%; font-weight:600; line-height:1.08; margin:0 0 12px; text-wrap:balance; }
+  p { margin:0; }
+  .intro { max-width:58ch; color:#cfd8ee; }
+  ul { list-style:none; margin:36px 0 0; padding:0; border-bottom:1px solid #4a5a8a; }
+  li a { display:grid; grid-template-columns:56px 1fr; gap:4px 20px; align-items:center; padding:20px 8px; border-top:1px solid #4a5a8a; color:inherit; text-decoration:none; }
+  svg { width:56px; height:56px; display:block; }
+  .name { display:block; font-size:1.375rem; font-weight:600; line-height:1.25; text-decoration:underline; text-decoration-color:#8a9ac8; text-decoration-thickness:1px; text-underline-offset:4px; }
+  .date { display:block; }
+  .about { display:block; color:#cfd8ee; }
+  a:hover { background:rgba(255,255,255,.07); } a:hover .name { text-decoration-color:#fff; }
+  a:focus-visible { outline:3px solid #8fb8ff; outline-offset:2px; }
+</style>
 </head>
 <body>
-<p><a href="/moon_venus_2026_12_31/moon_venus_2026_12_31.html">Venus, Moon, Mars and Jupiter, December 31, 2026</a></p>
+<main>
+  <h1>The sky from Vermont, December 2026</h1>
+  <p class="intro">Each page draws the sky for one night. Set a start and stop time, then press Start to watch it move.</p>
+  <ul>
+    <li><a href="/moon_venus_2026_12_31/">
+      <svg viewBox="-22 -22 44 44" aria-hidden="true"><circle r="20" fill="#3a4672"/><path fill="#f6f3e6" d="M0-20A20 20 0 0 0 0 20A2.8 20 0 0 1 0-20Z"/></svg>
+      <span><span class="name">Venus, Moon, Mars and Jupiter</span> <span class="date">December 31, before dawn</span> <span class="about">Venus low in the southeast, the Moon beside Spica, Mars and Jupiter high in the southwest.</span></span>
+    </a></li>
+    <li><a href="/moon_jupiter_2026_12_28/">
+      <svg viewBox="-22 -22 44 44" aria-hidden="true"><circle r="20" fill="#3a4672"/><path fill="#f6f3e6" d="M0-20A20 20 0 0 0 0 20A5.6 20 0 0 0 0-20Z"/></svg>
+      <span><span class="name">Moon, Mars and Jupiter</span> <span class="date">Night of December 28–29</span> <span class="about">The three make a long, bent line with Mars in the middle.</span></span>
+    </a></li>
+    <li><a href="/moon_jupiter_2026_12_26/">
+      <svg viewBox="-22 -22 44 44" aria-hidden="true"><circle r="20" fill="#3a4672"/><path fill="#f6f3e6" d="M0-20A20 20 0 0 0 0 20A13.6 20 0 0 0 0-20Z"/></svg>
+      <span><span class="name">Moon and Jupiter</span> <span class="date">Night of December 26–27</span> <span class="about">The Moon closes in on Jupiter, about 4° away before dawn.</span></span>
+    </a></li>
+  </ul>
+</main>
 </body>
 </html>
