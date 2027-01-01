@@ -14,7 +14,7 @@ This is the home page at **https://wvwhome.github.io/**. It links to web pages t
 ## Using a page
 
 1. Set a start time and a stop time. All times are Eastern Standard Time.
-2. Choose a speed, from real time to 30 minutes per second.
+2. Choose a speed, from real time to 30 minutes per second (1 hour on the planets page).
 3. Press **Start** to watch the sky move.
 
 You can also drag across the chart to pick a time. Tables under it give rise and set times. The Moon pages can also zoom in, and they show the distance between objects and each one's height and azimuth. The planets page shows when each planet is in view.
