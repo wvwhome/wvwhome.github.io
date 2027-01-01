@@ -6,6 +6,7 @@ This is the home page at **https://wvwhome.github.io/**. It links to web pages t
 
 | Night | What it shows | Page | Code |
 |---|---|---|---|
+| December 31 to January 1, sunset to sunrise | When Saturn, Jupiter, Mars and Venus are in view, and why Mercury isn't | [Open](https://wvwhome.github.io/planets_2026_12_31/) | [planets_2026_12_31](https://github.com/wvwhome/planets_2026_12_31) |
 | December 31, before dawn | Venus low in the southeast, the Moon beside Spica, Mars and Jupiter high in the southwest | [Open](https://wvwhome.github.io/moon_venus_2026_12_31/) | [moon_venus_2026_12_31](https://github.com/wvwhome/moon_venus_2026_12_31) |
 | December 28–29 | The Moon, Mars and Jupiter in a long, bent line | [Open](https://wvwhome.github.io/moon_jupiter_2026_12_28/) | [moon_jupiter_2026_12_28](https://github.com/wvwhome/moon_jupiter_2026_12_28) |
 | December 26–27 | The Moon closing in on Jupiter, about 4° away before dawn | [Open](https://wvwhome.github.io/moon_jupiter_2026_12_26/) | [moon_jupiter_2026_12_26](https://github.com/wvwhome/moon_jupiter_2026_12_26) |
@@ -16,11 +17,11 @@ This is the home page at **https://wvwhome.github.io/**. It links to web pages t
 2. Choose a speed, from real time to 30 minutes per second.
 3. Press **Start** to watch the sky move.
 
-You can also drag across the height chart to pick a time, or change the view to look closer. Tables under the chart give the distance between objects, and each one's height, azimuth, and rise and set times.
+You can also drag across the chart to pick a time. Tables under it give rise and set times. The Moon pages can also zoom in, and they show the distance between objects and each one's height and azimuth. The planets page shows when each planet is in view.
 
 ## Where the positions come from
 
-The Moon and planet positions are from [NASA/JPL Horizons](https://ssd.jpl.nasa.gov/horizons/). Each page adjusts them for a spot in Vermont near 44.18° N, 73.22° W. Elsewhere, heights and rise times will differ. Hills and trees will delay the rise times.
+The Moon and planet positions are from [NASA/JPL Horizons](https://ssd.jpl.nasa.gov/horizons/). Each page adjusts them for one spot in Vermont: Vergennes for the planets page, and near 44.18° N, 73.22° W for the others. Elsewhere, heights and rise times will differ. Hills and trees will delay the rise times.
 
 The positions are stored in each page, so a saved copy works without the internet.
 
